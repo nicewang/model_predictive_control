@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "Basic Model Predictive Control Python Library"
+abstract: "A lightweight C++/Python box-constrained Quadratic Programming (QP) Model Predictive Control (MPC) solver library with Python bindings."
+authors:
+  - family-names: "Wang"
+    given-names: "Xiaonan"
+    orcid: "https://orcid.org/0009-0001-7747-6598"
+version: 0.1.1.1
+date-released: 2026-12-10
+url: "https://github.com/nicewang/model_predictive_control/tree/basic_template_py"
+repository-code: "https://github.com/nicewang/model_predictive_control/tree/basic_template_py"
+keywords:
+  - "model predictive control"
+  - "quadratic programming"
+  - "motion planning"
+  - "cpp"
+  - "python"
+license: MIT
