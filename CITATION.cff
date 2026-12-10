@@ -6,7 +6,7 @@ authors:
   - family-names: "Wang"
     given-names: "Xiaonan"
     orcid: "https://orcid.org/0009-0001-7747-6598"
-version: 0.1.1.1
+version: 0.1.1.2
 date-released: 2026-12-10
 url: "https://github.com/nicewang/model_predictive_control/tree/basic_template_py"
 repository-code: "https://github.com/nicewang/model_predictive_control/tree/basic_template_py"
